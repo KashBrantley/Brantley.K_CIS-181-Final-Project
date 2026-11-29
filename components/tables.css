@@ -1,0 +1,56 @@
+@charset "utf-8";
+
+/* COLORS */
+:root {
+    --background-surface: #EFEFEF;
+    --primaryColor: #43281C;
+    --secondaryColor: #333D29;
+    --color3: #273130;
+    --color4: #626D58;
+    --color5: #D4F4DD;
+    --color6: #EDE0D4;
+    --highlight: #FBF2C6;
+}
+
+/* STYLES */
+table {
+   background-image: linear-gradient(var(--color3), var(--secondaryColor),var(--primaryColor));
+   border: gray solid 5px;
+   margin: 0px 100px;
+   vertical-align: middle;
+   min-width: 1020px;
+}
+
+thead {
+    position: sticky;
+}
+
+thead tr:not(:first-of-type) th {
+    background-color: var(--secondaryColor);
+}
+
+th, td {
+   border: var(--color5) solid 2px;
+   line-height: 1.2em;
+   padding: 8px;
+}
+
+th {
+   background-color: var(--primaryColor);
+   color: var(--color6);
+   font-family: Exo;
+   font-weight: bold;
+   font-size: 2em;
+}
+
+td {
+   color: var(--color6);
+   font-size: 2em;
+   vertical-align: top;
+}
+
+td>img {
+   max-width: 500px;
+   max-height: 355px;
+   min-height: 300px;
+}

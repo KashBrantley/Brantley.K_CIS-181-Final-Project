@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    
+    <title>Kash's Cafe</title>
+
+    <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+
+    <link rel="stylesheet" href="components/styles.css">
+    
+    <link rel="icon" href="images/icons/icon.png">
+</head>
+
+<body>
+    <header>
+        <!--Navigation bar-->
+        <div id="nav-placeholder"></div>
+
+        <script>
+            $(function(){$("#nav-placeholder").load("nav.html");});
+        </script>
+        <!--end of Navigation bar-->
+    </header>
+    
+    <h1 class="page-title">Welcome to the cafe!</h1>
+    
+    <section>
+        <div class="body-content home-page">
+            <video autoplay loop muted>
+                <source src="videos/coffee-pour.mov" type="video/mp4"/>
+            </video>
+
+            <ul id="hours">
+                <h2>Why don't you stop by for a visit?</h2>   
+                <li>Sunday: CLOSED</li>
+                <li>Mon - Thurs: 5 AM - 1 PM</li>
+                <li>Fri - Sat: 7 AM - 2 PM</li>
+            </ul>
+
+            <div class="body-content email">
+                <h3>Have inquiries or comments?</h3>
+                <a id="email-address" href="mailto:questions@kashcafe.com">Contact us.</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+        <div id="footer-placeholder">
+            <script>
+                $(function(){$("#footer-placeholder").load("footer.html");});
+            </script>
+        </div>
+    <!-- End of Footer -->
+</body>
+</html>

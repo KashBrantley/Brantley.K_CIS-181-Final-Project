@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    
+    <title>Kash's Cafe - Promos</title>
+
+    <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+
+    <link rel="stylesheet" href="components/styles.css">
+    <link rel="stylesheet" href="components/tables.css">
+    <link rel="icon" href="images/icons/icon.png">
+
+    
+</head>
+
+<body>
+    <header>
+        <!--Navigation Bar-->
+        <div id="nav-placeholder"></div>
+
+        <script>
+            $(function(){$("#nav-placeholder").load("nav.html");});
+        </script>
+        <!--End of Navigation bar-->
+    </header>
+    
+    <h1 class="page-title">Promotions & Deals</h1>
+
+    <section>
+        <table>
+             <thead>
+                <tr>
+                    <th id="promo-table-head" colspan="5">C U R R E N T &nbsp;&nbsp; P R O M O S</th>
+                </tr>
+                <tr>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Description</th>
+                    <th>Image</th>
+                    <th>Place Order</th>
+                </tr>
+            </thead>
+
+            <tbody id="promo-table-body" class="promo-table-body">
+                <tr>
+                    <td>Croissant 6-Pack</td>
+                    <td>16.00</td>
+                    <td>Our buttery, pastries in a multi-pack! Available for pre-orders. Limited to 2 per order.</td>
+                    <td><img src="images/menu/croissant-promo.jpg"></td>
+                    <td><button class="order-promo-btn" onclick="location.href='order.html'">Place Order</button></td>
+                </tr>
+                <tr>
+                    <td>16 Mini Blueberry Muffins</td>
+                    <td>25.00</td>
+                    <td>Our buttery-rich muffins in a bite-sized form! Made fresh for pre-order. Limited to 1 per order.</td>
+                    <td><img src="images/menu/miniblueberrymuffins.jpg"></td>
+                    <td><button class="order-promo-btn" onclick="location.href='order.html'">Place Order</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Footer -->
+        <div id="footer-placeholder">
+            <script>
+                $(function(){$("#footer-placeholder").load("footer.html");});
+            </script>
+        </div>
+    <!-- End of Footer -->
+</body>
+</html>

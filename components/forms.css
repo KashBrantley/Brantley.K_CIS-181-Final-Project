@@ -1,0 +1,58 @@
+@charset "utf-8";
+
+/* COLORS */
+:root {
+    --background-surface: #EFEFEF;
+    --primaryColor: #43281C;
+    --secondaryColor: #333D29;
+    --color3: #273130;
+    --color4: #626D58;
+    --color5: #D4F4DD;
+    --color6: #EDE0D4;
+    --highlight: #FBF2C6;
+}
+
+section {
+  display: flex;
+  flex-direction: row;
+}
+
+/* FORM STYLES */
+form {
+  display: block;
+  margin-left: 100px;
+  width: 30%;
+  /* justify-content: center; */
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid var(--color6);
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+#submit-order-btn {
+  width: 100%;
+  background-color: #4CAF50;
+  color: var(--color6);
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#submit-order-btn:hover {
+    background-color: var(--color5);
+    color: var(--color4)
+}
+
+#cancel-btn {
+    width: auto;
+    padding: 10px 18px;
+    color: red;
+}

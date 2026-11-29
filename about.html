@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        
+        <title>Kash's Cafe - About</title>
+
+        <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+
+        <link rel="stylesheet" href="components/styles.css">
+        <link rel="icon" href="images/icons/icon.png">
+
+    </head>
+
+    <body>
+        <header>
+            <!--Navigation bar-->
+            <div id="nav-placeholder"></div>
+
+            <script>
+                $(function(){$("#nav-placeholder").load("nav.html");});
+            </script>
+            <!--end of Navigation bar-->
+        </header>
+
+        <h1 class="page-title">About</h1>
+        
+        <section>            
+            <div class="body-content">
+                <video autoplay loop muted>
+                    <source src="videos/espresso-shot.mp4" type="video/mp4"/>
+                </video>
+                
+                <article id="about-body">
+                    <h2>Welcome to Kash's Cafe!</h2>
+                    <p>We have been serving drinks and treats for over 5 years! It all started with a dream to have a place for community, opportunity, and giving back.</p>
+
+                    <p>We are dedicated to hiring employees from the local community and paying a fair wage. To ensure this, the founder's salary is capped to make no more than 10 times the lowest wage.</p>
+
+                    <p>We give away leftover pastries at the end of the day to the local shelters as well to mitigate food waste.</p>
+
+                    <h3>Thank you for supporting us in our endeavors!</h3>
+                </article>
+            </div>
+
+            
+        </section>
+        <!-- Footer -->
+        <div id="footer-placeholder">
+            <script>
+                $(function(){$("#footer-placeholder").load("footer.html");});
+            </script>
+        </div>
+    <!-- End of Footer -->
+    </body>
+</html>

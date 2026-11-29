@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    
+    <title>Kash's Cafe - Order</title>
+
+    <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+    <script src="components/modal.js"></script>
+    
+
+    <link rel="stylesheet" href="components/styles.css">
+    <link rel="stylesheet" href="components/forms.css">
+    <link rel="stylesheet" href="components/modals.css">
+
+    <link rel="apple-touch-icon" href="images/icons/icon.png">
+    <link rel="icon" href="images/icons/icon.png">
+</head>
+
+<body>
+    <header>
+        <!--Navigation bar-->
+        <div id="nav-placeholder"></div>
+
+        <script>
+            $(function(){$("#nav-placeholder").load("nav.html");});
+        </script>
+        <!--end of Navigation bar-->
+    </header>
+
+    <h1 class="page-title">Orders</h1>
+    
+    <section>
+        <!-- Form -->
+        <form class="personal-info">
+                <label for="name">Name</label>
+                <input name="name" type="text" maxlength="30"  >
+                <label for="phone">Phone Number</label>
+                <input name="phone" type="tel"  >
+                <label for="email">Email</label>
+                <input name="email" type="email"  >
+                <label for="mailaddress1">Mailing Address 1</label>
+                <input name="mailaddress1" type="text"  >
+                <label for="mailaddress2">Address 2</label>
+                <input name="mailaddress2" type="text">
+                <label for="city">City</label>
+                <input name="city" type="text"  >
+                <label for="stateOrProvince">State/Province</label>
+                <input name="stateOrProvince" type="text" >
+                <label for="postalCode">Postal Code</label>
+                <input name="postalCode" type="TEXT" maxlength="5" >
+        </form>
+
+        <form class="card-info">
+                <label for="cardnum">Card Number</label>
+                <input name="cardnum" type="text" pattern="[0-9]*" maxlength="16" >
+                <label for="expirydate">Expiration Date (mm/yy)</label>
+                <input name="expirydate" type="text" pattern="^\d\d/\d\d$" maxlength="5" >
+                <label for="cvv">CVV</label>
+                <input name="cvv" type="text" pattern="[0-9]*" maxlength="3" >
+                <button type="submit" id="submit-order-btn">Place Order</button>
+                <button id="cancel-btn">Cancel</button>
+                
+                <h3>Note: You will recieve order confirmation via email.</h3>
+        </form>
+    </section>
+
+    <!-- Modal content -->
+    <div class="order-modal">
+        <div class="modal-header">
+            <span class="close">&times;</span>
+            <h2>Order Placed</h2>
+        </div>
+        <div class="modal-body">
+            <p>We have received your order.</p>
+            <p>Thank you for your patronage!</p>
+        </div>
+        <div class="modal-footer">
+            <h3>Kash's Cafe</h3>
+        </div>
+    </div>
+
+    <!-- Footer -->
+        <div id="footer-placeholder">
+            <script>
+                $(function(){$("#footer-placeholder").load("footer.html");});
+            </script>
+        </div>
+    <!-- End of Footer -->
+</body>
+</html>

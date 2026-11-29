@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    
+    <title>Kash's Cafe - Menu</title>
+
+    <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+
+    <link rel="stylesheet" href="components/styles.css">
+    <link rel="stylesheet" href="components/tables.css">
+    <link rel="icon" href="images/icons/icon.png">
+    
+</head>
+
+<body>
+    <header>
+        <!--Navigation bar-->
+        <div id="nav-placeholder">
+            <script>
+                $(function(){$("#nav-placeholder").load("nav.html");});
+            </script>
+        </div>
+        <!--End of Navigation bar-->
+    
+    </header>
+    
+    <h1 class="page-title">Menu</h1>
+    
+    <section>
+        
+        <table id="menu-table" class="menu-table" style="display: block;">
+            <thead>
+                <tr>
+                    <th id="coffee-table-head" colspan="4">C O F F E E</th>
+                </tr>
+                <tr>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Description</th>
+                    <th>Image</th>
+                </tr>
+            </thead>
+
+            <tbody id="coffee-table-body" class="menu-table-body">
+                <tr>
+                    <td>Americano</td>
+                    <td>1.50</td>
+                    <td>Freshly pulled shots of espresso combined with hot water.</td>
+                    <td><img src="images/menu/americano.jpg"></td>
+                </tr>
+                <tr>
+                    <td>Cappuccino</td>
+                    <td>3.75</td>
+                    <td>A freshly pulled shot of espresso layered with steamed whole milk and thick rich foam to offer a luxurious velvety texture and complex aroma.</td>
+                    <td><img src="images/menu/cappuccino.jpg"></td>
+                </tr>
+                <tr>
+                    <td>Macchiato</td>
+                    <td>3.25</td>
+                    <td>A perfectly roasted coffee with steamed non-fat milk and topped with thick foam to create a delicious pick-me-up treat.</td>
+                    <td><img src="images/menu/macchiato.jpg"></td>
+                </tr>
+                <tr>
+                    <td>Iced Coffee</td>
+                    <td>3.15</td>
+                    <td>Our specially brewed coffee served over ice for a refreshing and bold taste.</td>
+                    <td><img src="images/menu/icedcoffee.jpg"></td>
+                </tr>
+                <tr>
+                    <td>Frappuccino</td>
+                    <td>3.75</td>
+                    <td>Non-fat milk blended with caramel and ice, then topped with whipped cream. A delicious non-caffeinated treat.</td>
+                    <td><img src="images/menu/frappuccino.jpg"></td>
+                </tr>
+            </tbody>
+
+            <thead>
+                <tr>
+                    <th id="tea-table-head" colspan="4">T E A</th>
+                </tr>
+                <tr>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Description</th>
+                    <th>Image</th>
+                </tr>
+            </thead>
+
+            <tbody id="tea-table-body" class="menu-table-body">
+                <tr>
+                    <td>Green Tea</td>
+                    <td>1.75</td>
+                    <td>A tea with a delightfully subtle flavor.</td>
+                    <td><img src="images/menu/greentea.jpg"></td>
+                </tr>
+                <tr>
+                    <td>Black Tea</td>
+                    <td>1.75</td>
+                    <td>A tea with a strong, distinct taste. Slight caffeine content.</td>
+                    <td><img src="images/menu/blacktea.jpg"></td>
+                </tr>
+                <tr>
+                    <td>Mint Tea</td>
+                    <td>1.85</td>
+                    <td>An herbal tea that offers a refreshing kick.</td>
+                    <td><img src="images/menu/minttea.jpg"></td>
+                </tr>
+            </tbody>
+
+            <thead>
+                <tr>
+                    <th id="pastry-table-head" colspan="4">P A S T R Y</th>
+                </tr>
+                <tr>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Description</th>
+                    <th>Image</th>
+                </tr>
+            </thead>
+
+            <tbody id="pastry-table-body" class="menu-table-body">
+                <tr>
+                    <td>Croissant</td>
+                    <td>4.80</td>
+                    <td>A buttery, crescent-shaped French pastry; batches made fresh daily.</td>
+                    <td><img src="images/menu/croissant.jpg"></td>
+                </tr>
+                <tr>
+                    <td>Blueberry Muffin</td>
+                    <td>1.75</td>
+                    <td>Our muffins taste buttery-rich and are loaded with blueberries! Made fresh daily.</td>
+                    <td><img src="images/menu/blueberrymuffin.jpg"></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <a href="#top" id="top-link" style="text-align: center;"><br>Back to top</a>
+    </section>
+        <!-- Footer -->
+         
+        <div id="footer-placeholder">
+            <script>
+                $(function(){$("#footer-placeholder").load("footer.html");});
+            </script>
+        </div>
+    <!-- End of Footer -->
+        </body>
+</html>
