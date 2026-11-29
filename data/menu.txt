@@ -3,10 +3,10 @@
 
 HOT COFFEE
 ====================
-Name: Black Americano
+Name: Americano
 Price: 1.50
 Description: Freshly pulled shots of espresso combined with hot water.
-Image: blackamericano.png
+Image: americano.png
 
 Name: Cappuccino
 Price: 3.75,
@@ -15,13 +15,8 @@ Image: cappuccino.png
 
 Name: Macchiato
 Price: 3.25,
-Description: Our perfectly roasted coffees are blended with our powders, steamed non-fat milk and topped with thick foam to create a delicious pick-me-up treat.
+Description: A perfectly roasted coffee with steamed non-fat milk and topped with thick foam to create a delicious pick-me-up treat.
 Image: macchiato.png
-
-Name: Flat White
-Price: 3.25,
-Description: A doubel-shot of espresso, combined with our signature powders and lightly aerated milk to create the perfect, velvety espresso beverage. Available in hazelnut, vanilla, mocha or classic flat white.
-Image: flatwhite.png
 
 +++++++++++++++++++++++++++++++++
 
@@ -29,18 +24,13 @@ ICED COFFEE
 ====================
 Name: Frappuccino
 Price: 3.75,
-Description: Non-fat milk blended with our signature powders and ice, then topped with whipped cream. A delicious non-caffeinated treat.
+Description: Non-fat milk with caramel and ice, then topped with whipped cream. A delicious non-caffeinated treat.
 Image: frappuccino.png
 
 Name: Iced Coffee
 Price: 3.15,
 Description: Our specially brewed coffee served over ice for a refreshing and bold taste.
 Image: icedcoffee.png
-
-Name: Cold Brew
-Price: 1.85,
-Description: Our signature Cold Brew Coffee is a premium blend of Bali Blue Moon and Ethiopia Yirgacheffe coffees with chicory steeped cold for 20 hours, offering rich, vibrant flavors.
-Image: coldbrew.png
 
 +++++++++++++++++++++++++++++++++
 
@@ -56,6 +46,11 @@ Price: 1.75,
 Description: A tea with a strong, distinct taste. Slight caffeine content.
 Image: blacktea.png
 
+Name: Mint Tea
+Price: 1.85
+Description: A tea with a strong, distinct taste. Slight caffeine content.
+Image: images/menu/minttea.jpg
+
 +++++++++++++++++++++++++++++++++
 
 PASTRIES
@@ -65,7 +60,7 @@ Price: 2.80,
 Description: A buttery, crescent-shaped French pastry; batches made fresh daily.
 Image: croissant.png
 
-Name: Chocolate Chip Muffin
+Name: Blueberry Muffin
 Price: 1.75,
-Description: Our muffins are incredibly rich and loaded with chocolate chips in every bite!
-Image: muffin.png
+Description: Our muffins taste buttery-rich and are loaded with blueberries! Made fresh daily.
+Image: blueberrymuffin.png
