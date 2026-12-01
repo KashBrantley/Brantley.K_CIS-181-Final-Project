@@ -1,61 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width">
-    
-    <title>Kash's Cafe</title>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
 
-    <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+        <title>Kash's Cafe</title>
 
-    <link rel="stylesheet" href="components/styles.css">
-    
-    <link rel="icon" href="images/icons/icon.png">
-</head>
+        <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
 
-<body>
-    <header>
-        <!--Navigation bar-->
-        <div id="nav-placeholder"></div>
+        <link rel="stylesheet" href="components/styles.css">
 
-        <script>
-            $(function(){$("#nav-placeholder").load("nav.html");});
-        </script>
-        <!--end of Navigation bar-->
-    </header>
-    
-    <h1 class="page-title home-page">Welcome to the cafe!</h1>
-    
-    <section>
-        <div class="body-content home-page">
-            <video autoplay loop muted>
-                <source src="videos/coffee-pour.mov" type="video/mp4"/>
-            </video>
+        <link rel="icon" href="images/icons/icon.png">
+    </head>
 
-            <ul id="hours">
-                <h2>Why don't you stop by for a visit?</h2>   
-                <li>Sunday: CLOSED</li>
-                <li>Mon - Thurs: 5 AM - 1 PM</li>
-                <li>Fri - Sat: 7 AM - 2 PM</li>
-            </ul>
+    <body>
+        <header>
+            <!--Navigation bar-->
+            <div id="nav-placeholder"></div>
 
-            <div class="body-content contact">
-                <div class="email-contact">
-                    <h3>Have inquiries or comments?</h3>
-                    <a id="email-address" href="mailto:questions@kashcafe.com">Contact us.</a>
+            <script>
+                $(function () { $("#nav-placeholder").load("nav.html"); });
+            </script>
+            <!--end of Navigation bar-->
+        </header>
+
+        <h1 class="page-title home-page">Welcome to the cafe!</h1>
+
+        <section>
+            <div class="body-content home-page">
+                <video autoplay loop muted>
+                    <source src="videos/coffee-pour.mov" type="video/mp4" />
+                </video>
+
+                <ul id="hours">
+                    <h2>Why don't you stop by for a visit?</h2>
+                    <li>Sunday: CLOSED</li>
+                    <li>Mon - Thurs: 5 AM - 1 PM</li>
+                    <li>Fri - Sat: 7 AM - 2 PM</li>
+                </ul>
+
+                <div class="body-content contact">
+                    <div class="email-contact">
+                        <h3>Have inquiries or comments?</h3>
+                        <a id="email-address" href="mailto:questions@kashcafe.com">Contact us.</a>
+                    </div>
                 </div>
             </div>
-        </div>
 
-    </section>
+        </section>
 
-    <!-- Footer -->
+        <!-- Footer -->
         <div id="footer-placeholder">
             <script>
-                $(function(){$("#footer-placeholder").load("footer.html");});
+                $(function () { $("#footer-placeholder").load("footer.html"); });
             </script>
         </div>
-    <!-- End of Footer -->
-</body>
+        <!-- End of Footer -->
+    </body>
+
 </html>
