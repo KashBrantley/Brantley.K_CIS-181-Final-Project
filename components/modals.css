@@ -58,7 +58,7 @@
   cursor: pointer;
 }
 
-img {
+.modal-content>img {
   max-width: 10%;
   justify-content: center;
 }
