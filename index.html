@@ -15,40 +15,38 @@
     </head>
 
     <body>
-        <header>
-            <!--Navigation bar-->
-            <div id="nav-placeholder"></div>
-
+        <!--Header-->
+        <div id="header">
             <script>
-                $(function () { $("#nav-placeholder").load("nav.html"); });
+                $(function () { $("#header").load("header.html"); });
             </script>
-            <!--end of Navigation bar-->
-        </header>
+        </div>
+        <!--end of Header-->
 
         <h1 class="page-title home-page">Welcome to the cafe!</h1>
 
-        <section>
-            <div class="body-content home-page">
+        <section class="greeting">
+            <div class="body-content">
                 <video autoplay loop muted>
                     <source src="videos/coffee-pour.mov" type="video/mp4" />
                 </video>
 
                 <ul id="hours">
-                    <h2>Why don't you stop by for a visit?</h2>
+                    <h3>Why don't you stop by for a visit?</h3>
                     <li>Sunday: CLOSED</li>
                     <li>Mon - Thurs: 5 AM - 1 PM</li>
                     <li>Fri - Sat: 7 AM - 2 PM</li>
                 </ul>
+            </div>
+        </section>
 
-                <div class="body-content contact">
-                    <div class="email-contact">
-                        <h3>Have inquiries or comments?</h3>
-                        <a id="email-address" href="mailto:questions@kashcafe.com">Contact us.</a>
-                    </div>
+        <aside>
+            <div class="body-content contact">
+                <div class="email-contact">
+                    <h3>Have inquiries or comments? <a id="email-address" href="mailto:questions@kashcafe.com">Contact us.</a></h3>
                 </div>
             </div>
-
-        </section>
+        </aside>
 
         <!-- Footer -->
         <div id="footer-placeholder">

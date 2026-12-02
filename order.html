@@ -8,7 +8,6 @@
         <title>Kash's Cafe - Order</title>
 
         <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
-        <!-- <script src="components/modal.js"></script> -->
 
         <link rel="stylesheet" href="components/styles.css">
         <link rel="stylesheet" href="components/forms.css">
@@ -19,74 +18,74 @@
     </head>
 
     <body>
-        <header>
-            <!--Navigation bar-->
-            <div id="nav-placeholder"></div>
-
+        <!--Header-->
+        <div id="header">
             <script>
-                $(function () { $("#nav-placeholder").load("nav.html"); });
+                $(function () { $("#header").load("header.html"); });
             </script>
-            <!--end of Navigation bar-->
-        </header>
-
+        </div>
+        <!--end of Header-->
+        
         <h1 class="page-title">Orders</h1>
 
         <section>
             <!-- Form -->
-            <form class="personal-info">
-                <label for="name">Name</label>
-                <input id="name" type="text" maxlength="30" autocomplete="name">
-                <label for="phone">Phone Number</label>
-                <input id="phone" type="tel" autocomplete="mobile">
-                <label for="email">Email</label>
-                <input id="email" type="email" autocomplete="email">
-                <label for="mailaddress1">Mailing Address 1</label>
-                <input id="mailaddress1" type="text">
-                <label for="mailaddress2">Address 2</label>
-                <input id="mailaddress2" type="text">
-                <label for="city">City</label>
-                <input id="city" type="text">
-                <label for="stateOrProvince">State/Province</label>
-                <input id="stateOrProvince" type="text">
-                <label for="postalCode">Postal Code</label>
-                <input id="postalCode" type="TEXT" maxlength="5">
-            </form>
+            <form onsubmit="document.getElementById('order-modal').style.display = 'block';">
+                <fieldset class="personal-info">
+                    <label for="name">Name</label>
+                    <input id="name" type="text" maxlength="30" autocomplete="name">
+                    <label for="phone">Phone Number</label>
+                    <input id="phone" type="tel" autocomplete="mobile">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" autocomplete="email">
+                    <label for="mailaddress1">Mailing Address 1</label>
+                    <input id="mailaddress1" type="text">
+                    <label for="mailaddress2">Address 2</label>
+                    <input id="mailaddress2" type="text">
+                    <label for="city">City</label>
+                    <input id="city" type="text">
+                    <label for="stateOrProvince">State/Province</label>
+                    <input id="stateOrProvince" type="text">
+                    <label for="postalCode">Postal Code</label>
+                    <input id="postalCode" type="TEXT" maxlength="5">
+                </fieldset>
 
-            <form class="card-info">
-                <label for="cardnum">Card Number</label>
-                <input id="cardnum" type="text" pattern="[0-9]*" maxlength="16">
-                <label for="expirydate">Expiration Date (mm/yy)</label>
-                <input id="expirydate" type="text" pattern="^\d\d/\d\d$" maxlength="5">
-                <label for="cvv">CVV</label>
-                <input id="cvv" type="text" pattern="[0-9]*" maxlength="3">
-                <button type="submit" id="submit-order-btn"
-                    onclick="document.getElementById('order-modal').style.display = 'block';">Place Order</button>
-                <button id="cancel-btn">Cancel</button>
+                <fieldset class="card-info">
+                    <label for="cardnum">Card Number</label>
+                    <input id="cardnum" type="text" pattern="[0-9]*" maxlength="16">
+                    <label for="expirydate">Expiration Date (mm/yy)</label>
+                    <input id="expirydate" type="text" pattern="^\d\d/\d\d$" maxlength="5">
+                    <label for="cvv">CVV</label>
+                    <input id="cvv" type="text" pattern="[0-9]*" maxlength="3">
+                    <button type="submit" id="submit-order-btn">Place Order</button>
+                    <button id="cancel-btn">Cancel</button>
 
-                <h3>Note: You will recieve order confirmation via email.</h3>
+                    <h3>Note: You will recieve order confirmation via email.</h3>
+                </fieldset>
             </form>
         </section>
 
         <!-- Modal content -->
-        <div id="order-modal">
+        <dialog id="order-modal">
             <div class="modal-content">
-                <span class="close" display="none"
+                <span class="close"
                     onclick="document.getElementById('order-modal').style.display = 'none';">&times;</span>
                 <h2>Order Placed</h2>
                 <h3>We have received your order.</h3>
                 <h3>Thank you for your patronage!</h3><br><br>
-                <img src="images/icons/Kash’s Cafe-transparent.png">
+                <img src="images/icons/Kash’s Cafe-transparent.png"><br><br>
+                <!-- <button type="button" commandfor="order-modal" command="close">Close</button> -->
             </div>
-        </div>
+        </dialog>
 
         <script>
 
         </script>
 
         <!-- Footer -->
-        <div id="footer-placeholder">
+        <div id="footer">
             <script>
-                $(function () { $("#footer-placeholder").load("footer.html"); });
+                $(function () { $("#footer").load("footer.html"); });
             </script>
         </div>
         <!-- End of Footer -->

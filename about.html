@@ -15,19 +15,17 @@
     </head>
 
     <body>
-        <header>
-            <!--Navigation bar-->
-            <div id="nav-placeholder"></div>
-
+        <!--Header-->
+        <div id="header">
             <script>
-                $(function(){$("#nav-placeholder").load("nav.html");});
+                $(function () { $("#header").load("header.html"); });
             </script>
-            <!--end of Navigation bar-->
-        </header>
+        </div>
+        <!--end of Header-->
 
-        <h1 class="page-title about-page">About</h1>
+        <h1 class="page-title about-title">About</h1>
         
-        <section>            
+        <section class="about-page">            
             <div class="body-content">
                 <video autoplay loop muted>
                     <source src="videos/espresso-shot.mp4" type="video/mp4"/>

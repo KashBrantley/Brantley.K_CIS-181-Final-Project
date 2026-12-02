@@ -12,17 +12,18 @@
     --highlight: #FBF2C6;
 }
 
+
 section {
-  display: flex;
-  flex-direction: row;
+  margin-bottom: 70px;
 }
 
 /* FORM STYLES */
 form {
   display: block;
   margin-left: 100px;
-  width: 30%;
-  /* justify-content: center; */
+  width: 50%;
+  display: flex;
+  flex-direction: row;
 }
 
 input {
