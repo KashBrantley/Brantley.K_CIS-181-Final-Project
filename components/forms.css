@@ -15,6 +15,7 @@
 
 section {
   margin-bottom: 70px;
+  min-width: min-content;
 }
 
 /* FORM STYLES */
@@ -24,6 +25,7 @@ form {
   width: 50%;
   display: flex;
   flex-direction: row;
+  min-width: min-content;
 }
 
 input {

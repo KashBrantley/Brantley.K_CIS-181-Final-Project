@@ -30,7 +30,7 @@
 
         <section>
             <!-- Form -->
-            <form onsubmit="document.getElementById('order-modal').style.display = 'block';">
+            <form>
                 <fieldset class="personal-info">
                     <label for="name">Name</label>
                     <input id="name" type="text" maxlength="30" autocomplete="name">
@@ -57,16 +57,15 @@
                     <input id="expirydate" type="text" pattern="^\d\d/\d\d$" maxlength="5">
                     <label for="cvv">CVV</label>
                     <input id="cvv" type="text" pattern="[0-9]*" maxlength="3">
-                    <button type="submit" id="submit-order-btn">Place Order</button>
+                    <button type="button" id="submit-order-btn" onclick="document.getElementById('order-modal').style.display = 'block';">Place Order</button>
                     <button id="cancel-btn">Cancel</button>
-
                     <h3>Note: You will recieve order confirmation via email.</h3>
                 </fieldset>
             </form>
         </section>
 
         <!-- Modal content -->
-        <dialog id="order-modal">
+        <div id="order-modal" style="display:none">
             <div class="modal-content">
                 <span class="close"
                     onclick="document.getElementById('order-modal').style.display = 'none';">&times;</span>
@@ -74,13 +73,8 @@
                 <h3>We have received your order.</h3>
                 <h3>Thank you for your patronage!</h3><br><br>
                 <img src="images/icons/Kash’s Cafe-transparent.png"><br><br>
-                <!-- <button type="button" commandfor="order-modal" command="close">Close</button> -->
             </div>
-        </dialog>
-
-        <script>
-
-        </script>
+        </div>
 
         <!-- Footer -->
         <div id="footer">
